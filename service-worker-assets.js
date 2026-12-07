@@ -1,17 +1,17 @@
 self.assetsManifest = {
-  "version": "SJAO1cj+",
+  "version": "+Y6v+fyo",
   "assets": [
     {
       "hash": "sha256-itxgC9CUXgA0s57EK2bjpHhRABlrtO8ndt+ThYI7Lus=",
       "url": "_content/Microsoft.AspNetCore.Components.WebAssembly.Authentication/AuthenticationService.js"
     },
     {
-      "hash": "sha256-FqC4/LiReDGpthLVpO5iz8X3FhpEDhOLjGNBD5i+wfc=",
-      "url": "_framework/Harbormaster.Admin.u329dwcufw.wasm"
+      "hash": "sha256-+q1zVutx2T/FRUq46xJlPQpog4lq2eobsCHrR4otafY=",
+      "url": "_framework/Harbormaster.Admin.y5b25uda1m.wasm"
     },
     {
-      "hash": "sha256-FH7FzUf0MLEVghLWRXNNlVEsyKoYNyD76/qmeOwALt0=",
-      "url": "_framework/Harbormaster.Contracts.8rgli1wh6d.wasm"
+      "hash": "sha256-sLkLAAZueAYfdAmuiiDf+to6TS9Wr621oP+z/JkCjAQ=",
+      "url": "_framework/Harbormaster.Contracts.oqfo8n9gpl.wasm"
     },
     {
       "hash": "sha256-0ck05XQf7kfFFXDZmlgZk+rD2V7VjcdLph0/scyd6bA=",
@@ -222,6 +222,10 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.958z1vx7fr.js"
     },
     {
+      "hash": "sha256-505Hk7asEO0/bhJMWgweujHHLCOP5grGB/twJxpDdLs=",
+      "url": "_framework/dotnet.fyxwze66er.js"
+    },
+    {
       "hash": "sha256-X9HNNO0PWod7guUohAjrSJMj6QxYLCm+SljNYaT8Nho=",
       "url": "_framework/dotnet.native.3bptkeu1pi.wasm"
     },
@@ -232,10 +236,6 @@ self.assetsManifest = {
     {
       "hash": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
       "url": "_framework/dotnet.runtime.v2rwe8u38b.js"
-    },
-    {
-      "hash": "sha256-CiM2PjAU2DNg5h9MeIyU0oeGzJP/8zTe2fWiwljnqPo=",
-      "url": "_framework/dotnet.ym569ypji6.js"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -270,8 +270,12 @@ self.assetsManifest = {
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-p4FZpWXrMIWmHK9td2KwzEszUeWzPV1RKG3hvV3ZYzs=",
+      "hash": "sha256-sDa1yYJtGUE0S613KG1Wejqx00JkmcXnebrkgWGUj8U=",
       "url": "index.html"
+    },
+    {
+      "hash": "sha256-4YhJr8TWLG7/LVvgcvmJ2trvPJC0Dp1+SoSEvFGZDPY=",
+      "url": "js/auth-persistence.js"
     },
     {
       "hash": "sha256-0vMYim0E+ke/+rFe4CjvhykYX/B+Mz328Nrh5YuHt9g=",
